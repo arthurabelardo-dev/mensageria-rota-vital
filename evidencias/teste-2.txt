@@ -1,0 +1,32 @@
+$ FILA=guias-demo-1796054709-2   (todos os processos desta execução)
+$ python fila.py
+[fila] Fila guias-demo-1796054709-2 ativa | http://localhost:9324/000000000000/guias-demo-1796054709-2 | visibility timeout: 15 s
+$ python consumidor.py   (C1)
+$ python consumidor.py   (C2)
+[C2] 13:05:10 PID 22512 | aguardando pedidos
+[C1] 13:05:10 PID 21160 | aguardando pedidos
+$ python produtor.py
+[C2] 13:05:11 PID 22512 | guia G-R-001 para H-Recife | confirmada
+[C1] 13:05:11 PID 21160 | guia G-R-002 para H-Recife | confirmada
+[C2] 13:05:11 PID 22512 | guia G-R-003 para H-Recife | confirmada
+[C1] 13:05:11 PID 21160 | guia G-R-004 para H-Recife | confirmada
+[C2] 13:05:11 PID 22512 | guia G-R-005 para H-Recife | confirmada
+[C1] 13:05:11 PID 21160 | guia G-R-006 para H-Recife | confirmada
+[C2] 13:05:11 PID 22512 | guia G-R-007 para H-Recife | confirmada
+[C1] 13:05:11 PID 21160 | guia G-R-008 para H-Recife | confirmada
+[C2] 13:05:11 PID 22512 | guia G-R-009 para H-Recife | confirmada
+[C1] 13:05:11 PID 21160 | guia G-R-010 para H-Recife | confirmada
+[C2] 13:05:11 PID 22512 | guia G-R-011 para H-Recife | confirmada
+[C1] 13:05:11 PID 21160 | guia G-R-012 para H-Recife | confirmada
+[C2] 13:05:11 PID 22512 | guia G-R-013 para H-Recife | confirmada
+[C1] 13:05:11 PID 21160 | guia G-R-014 para H-Recife | confirmada
+[C2] 13:05:11 PID 22512 | guia G-R-015 para H-Recife | confirmada
+[C1] 13:05:11 PID 21160 | guia G-R-016 para H-Recife | confirmada
+[C2] 13:05:11 PID 22512 | guia G-R-017 para H-Recife | confirmada
+[C1] 13:05:11 PID 21160 | guia G-R-018 para H-Recife | confirmada
+[C2] 13:05:11 PID 22512 | guia G-R-019 para H-Recife | confirmada
+[C1] 13:05:11 PID 21160 | guia G-R-020 para H-Recife | confirmada
+[C2] 13:05:11 PID 22512 | falha: sem requisicaoId | ID dfbb38f8-200c-4dbf-98f2-3a550e20028f | recebimento 1
+[produtor] 21 mensagens enviadas: 20 pedidos válidos e 1 inválido (ID dfbb38f8-200c-4dbf-98f2-3a550e20028f).
+[C2] 13:05:26 PID 22512 | falha: sem requisicaoId | ID dfbb38f8-200c-4dbf-98f2-3a550e20028f | recebimento 2
+Divisão observada: C1: 10 guias  |  C2: 10 guias
